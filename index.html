@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sudoku Solver</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Sudoku Solver</h1>
+        <p class="tagline">Backtracking visualizer</p>
+      </header>
+
+      <div id="board"></div>
+
+      <div class="legend">
+        <span class="legend-item"
+          ><span class="dot dot-fixed"></span>Given</span
+        >
+        <span class="legend-item"
+          ><span class="dot dot-filled"></span>Placed</span
+        >
+        <span class="legend-item"
+          ><span class="dot dot-active"></span>Trying</span
+        >
+        <span class="legend-item"
+          ><span class="dot dot-backtrack"></span>Backtrack</span
+        >
+      </div>
+
+      <div class="speed-row">
+        <label for="speed">Speed</label>
+        <input type="range" id="speed" min="1" max="5" step="1" value="3" />
+        <span id="speed-label">Normal</span>
+      </div>
+
+      <div class="buttons">
+        <button id="generate">New puzzle</button>
+        <button id="solve" class="primary">Solve</button>
+      </div>
+
+      <div class="status" id="status"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
